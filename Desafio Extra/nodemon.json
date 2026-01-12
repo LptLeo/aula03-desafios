@@ -1,0 +1,8 @@
+{
+ "ignore": [
+    "*.json",
+    "node_modules"
+ ],
+ "watch": ["src"],
+ "ext": "js, mjs"
+}
